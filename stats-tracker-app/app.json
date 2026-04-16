@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Stats Tracker",
+    "slug": "stats-tracker-app",
+    "version": "0.1.0",
+    "sdkVersion": "49.0.0",
+    "platforms": ["ios", "android", "web"],
+    "orientation": "portrait",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {"supportsTablet": true},
+    "android": {"adaptiveIcon": {"backgroundColor": "#ffffff"}}
+  }
+}
